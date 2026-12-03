@@ -3,3 +3,6 @@ COMPILE: javac -cp phidget22.jar "%f"
 RUN: java -cp ".;phidget22.jar" "%e.java"
 
 Replace %f and %e with file name 
+
+Website: 
+https://www.phidgets.com/education/learn/getting-started-kit-tutorial/
