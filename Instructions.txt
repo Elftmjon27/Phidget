@@ -1,8 +1,8 @@
 COMPILE: javac -cp phidget22.jar "%f"
 
-RUN: java -cp ".;phidget22.jar" "%e.java"
+RUN: java -cp ".;phidget22.jar" "%e"
 
-Replace %f and %e with file name 
+Replace %f with file (including .java) %e with file name (no .java) 
 
 Website: 
 https://www.phidgets.com/education/learn/getting-started-kit-tutorial/
